@@ -1,0 +1,8 @@
+{
+  "name": "Mamadou Elkathib — Applications Éducatives pour le Primaire",
+  "description": "Des outils numériques simples et chaleureux conçus pour les enseignants de l'école primaire et leurs élèves : gestion de classe, exercices interactifs et générateur de fiches pédagogiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
